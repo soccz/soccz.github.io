@@ -7328,6 +7328,62 @@
       }
     },
     {
+      "run_id": "843979b3a64dbfef173d16c5",
+      "ticker": "010130",
+      "period": "2026-q3",
+      "inquiry": null,
+      "summary_basis": "consolidated",
+      "receipt": "1c4c7006db04b0c0972985c616b5835900466a02a43f741b092897e830d1cf9d",
+      "origin": {
+        "kind": "current_engine",
+        "engine_hash": "84f21460235f471c9cbb9bb840d8812e2d602c6a07905d3119f4ab8fce234680"
+      },
+      "criteria": {
+        "schema_version": 1,
+        "revision": "c40bcb0b035f",
+        "selection_mode": "structured_priority",
+        "selection_label": "지원하는 구조화 우선순위 안에서 조사 선택을 적용합니다.",
+        "scope": "periodic_report",
+        "scope_label": "정기 보고서의 조사 순서와 확인 조건",
+        "principles": [
+          "자료 부족을 사업 악화로 바꾸지 않습니다.",
+          "외국인 매도만으로 검토에서 제외하지 않습니다.",
+          "사용자 기준과 사실 검증을 구분합니다.",
+          "업종과 자료의 범위에 맞는 지표를 사용합니다.",
+          "보고서는 자동 작성하며 사용자는 기준과 프롬프트를 조정합니다.",
+          "이전 판단에는 당시 기준을 보존합니다."
+        ],
+        "semantic_compliance_proven": false,
+        "limitation": "기준 버전과 선택 기록은 임의의 프롬프트 준수나 기업 판단의 정확성을 입증하지 않습니다."
+      },
+      "base_criteria_revision": "c40bcb0b035f",
+      "original_pdf_scope": "frozen_history",
+      "followup_sha256": "3e2f8a4f87401169a30dffcfe0d4634b0a88d03f17898cbd76feaca51c496727",
+      "body_followup_sha256": "7e84806a411f7cf625e61282a916aacf3b1cd2c091c3a3282018c5cd42371998",
+      "research_review_sha256": "581b7451edcfb177caa501abd9f464a03674926d4d6f46f2b515f192f88b8385",
+      "periodic_review_sha256": "bc78186c6cafe1445f4441763389944af502b74575955275b961ba10bd293fed",
+      "question_update_sha256": "cc8a606cc2a392b31ee96147a102c3e1cae17103d2cf9779e784320d7634670a",
+      "business_visual_sha256": "7bd46238b482901f32813538d9fe3e3ab599ccd91be14ea8f4e0a591fb0073d7",
+      "business_visual_status": "unavailable",
+      "research_review_scope": {
+        "sector": "nonfinancial",
+        "profit_decomposition": "reconciled",
+        "forward_observations": 0,
+        "valuation": "inputs_incomplete"
+      },
+      "previous_run_id": null,
+      "files": {
+        "index.html": "c23e000a09d016edcdb7d6a3b0fd5a5702c12036b1e3758d53e9989b39a013b0",
+        "summary.pdf": "09a7db30da3be5201b4f5d8a1d3dcd1edf5a041b5a2269970bd7314f0fc66dc2",
+        "detail.html": "82ad3929857ef332f983664cbb8bfdeca0b2fa811780227ce787d30fe0424fb7",
+        "evidence.html": "ce78cd3431846fe71b3d0bb721045d9b7b46318121c160284b042d6e891cbe7d",
+        "detail.pdf": "a5307a49ffea860a3292b0900d75e5e54ccb85c16e9cfece4371d131a7c74884",
+        "reader.pdf": "06aa0c2a0dfccccb6485bd255fb85c433eefd0b23f3466d140308680b886056b",
+        "followup.html": "ac57478c7f2335367d78fbce2d3c92d8b21a26bd1326e7678add6800bb1594f7",
+        "followup.pdf": "0cdee8f91de93b286a05d14a81ecac5509b86f229cfd1a88926fe2399e29379a"
+      }
+    },
+    {
       "run_id": "868ffa519905585f2c1876b1",
       "ticker": "002240",
       "period": "2026-h1",
@@ -16400,13 +16456,13 @@
       "followup_sha256": "06707d4ada7060b9bc1f3ddcf0e4d4841de6d91495fa604ade08137375729277",
       "relation": "no_prior_report",
       "report_run_id": null,
-      "latest_period_run_id": null,
+      "latest_period_run_id": "843979b3a64dbfef173d16c5",
       "body_status": "unsupported_format",
-      "body_binding_sha256": "ba2cd8e987e812bfacfb1ba56d5871a34e49d70258bf062147a11edef1417321",
+      "body_binding_sha256": "cc571c880994d2089f3ffb071b4ee20ac90da13205abd38580de1213d5ba818b",
       "research_review_sha256": "86ea9892fa81aac66000a7aaa538d60c7e57bcf882f152230eebdb7744944304",
       "files": {
-        "index.html": "95b7b37d013f3bc66ccc247d7b7d939cd42bf29dcfa91506f3b8e93ba7d59ddf",
-        "brief.pdf": "3aa33f4a49a60bd7e693593bfad4ab44d0801728b585c9232388061f96c5597b"
+        "index.html": "3f4d81aa11063a0546b282374cdcfac177cf15d339d6369bfa387e3dd07c449b",
+        "brief.pdf": "cc81ab22f0c1ad52a10a3af29d322ec9ef9718007ddf24716d8bdd3f24125b2f"
       }
     },
     {
@@ -67248,13 +67304,13 @@
       "followup_sha256": "3bd848c50de607c51113e49f1b43b19d634049273fe607e025c485d3bada073f",
       "relation": "no_prior_report",
       "report_run_id": null,
-      "latest_period_run_id": null,
+      "latest_period_run_id": "843979b3a64dbfef173d16c5",
       "body_status": "unsupported_format",
-      "body_binding_sha256": "4d7468aded5ae6b9ff24c714bbae5fb3d5a7820dea75f49cae1980154d490aec",
+      "body_binding_sha256": "c9afcbf730a23ea0ed67b61a57bd17a3ed905902f278f877c81ff308ec6b7bc7",
       "research_review_sha256": "86ea9892fa81aac66000a7aaa538d60c7e57bcf882f152230eebdb7744944304",
       "files": {
-        "index.html": "a65c3947c3e20295886a71fcc61e6312119af5ba8aef8ab8a9eda51857902753",
-        "brief.pdf": "e76e0e424d24f7a5b66c693055fc1d4fa9650ae8fd805462f2de9cb3b25bb4ef"
+        "index.html": "fea28154ab2ef68c8803e21b7b95af91c369d7fa7d586bc7c8bb65cd846d3dc5",
+        "brief.pdf": "a18b47f952eba186aa9ec62e7cbb0824612b802e437a3ebc4671339b2f7f411d"
       }
     },
     {
@@ -67280,13 +67336,13 @@
       "followup_sha256": "54ccc0f31f08f6299081412fb338e7f9cc477b2192293a4fba0467186b81a460",
       "relation": "no_prior_report",
       "report_run_id": null,
-      "latest_period_run_id": null,
+      "latest_period_run_id": "843979b3a64dbfef173d16c5",
       "body_status": "available",
-      "body_binding_sha256": "02f0cf48515a3f108f7e9226f864b4f54fa430aed41d5e68ae7a724559409227",
+      "body_binding_sha256": "a08357df0bd480a21c95b39d5b1406d4e8305faee5f6e553dc16304807e18525",
       "research_review_sha256": "86ea9892fa81aac66000a7aaa538d60c7e57bcf882f152230eebdb7744944304",
       "files": {
-        "index.html": "ba04928eebfe3ab57d9cd6a73e712dc9e6be2547cee67100a01523a52f19655a",
-        "brief.pdf": "2006e226704d7b51ee4476cb7e3ad06e7b5da29383434cddc91e32f4e9def367"
+        "index.html": "d19b1164c9567c956823fae1c855b1650cba319915d20ef3d7e25e3fd1192ffe",
+        "brief.pdf": "5b6caeb69b8fdceb305d0b7bbb94d9762a2529471a7da7b124f35788d43c251e"
       }
     },
     {
@@ -67312,13 +67368,13 @@
       "followup_sha256": "5bf99d17e01dda1e002f90516bff75efba2edb782db35c5798b43a69663ae80d",
       "relation": "no_prior_report",
       "report_run_id": null,
-      "latest_period_run_id": null,
+      "latest_period_run_id": "843979b3a64dbfef173d16c5",
       "body_status": "not_applicable",
       "body_binding_sha256": null,
       "research_review_sha256": "86ea9892fa81aac66000a7aaa538d60c7e57bcf882f152230eebdb7744944304",
       "files": {
-        "index.html": "0a197d77ca770f23ee85128c9bca104c8ac23fa6e12f36f1de9d7adb6dbc44a1",
-        "brief.pdf": "9d554ad3b2ae3d9b799812135905dd838a235611abdee7eceacafe7706bbb263"
+        "index.html": "04d68f8642c2c623cb2cbff8df1396f396ad275c93bbabe3d021a63f40acaaae",
+        "brief.pdf": "29c73f89e6fe20abfbcc7f396ea52f6e9e86fac3ec393131e72ed1679163c31b"
       }
     },
     {
@@ -67740,10 +67796,10 @@
   ],
   "deferred_reports": [],
   "delivery": {
-    "generated_at": "2026-12-02T19:02:58.857279+09:00",
+    "generated_at": "2026-12-03T08:29:31.275291+09:00",
     "observed_at": "2026-12-02T18:30:37+09:00",
-    "accepted_reports": 219,
-    "prepared_reports": 219,
+    "accepted_reports": 220,
+    "prepared_reports": 220,
     "deferred_reports": 0
   },
   "criteria": {
@@ -67765,8 +67821,8 @@
     "limitation": "기준 버전과 선택 기록은 임의의 프롬프트 준수나 기업 판단의 정확성을 입증하지 않습니다."
   },
   "followup_coverage": {
-    "reports": 219,
-    "companies": 176,
+    "reports": 220,
+    "companies": 177,
     "events": 1719,
     "condition_fulfillments": 0,
     "model_selection_changed": false
@@ -69453,7 +69509,7 @@
         "event_id": "aefd1aac82cec79483ad7365",
         "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260907800121",
         "source_event_sha256": "da45dcd798302c46497e5b9fea228f87a01cbf81e47a3b2296c9a843fa649b20",
-        "assessment_sha256": "9d4d508bdfa69c404bebd61159d19e2ea4a6f413e3b2f1bfe1e589dde42edffd",
+        "assessment_sha256": "8cb8ec9cb34a2730ce9f43df35df63095f80b5f483acf67d83a1a974923e176d",
         "evidence_fact_ids": [],
         "inquiry_ids": [],
         "judgment": "not_determined",
@@ -92667,7 +92723,7 @@
         "event_id": "27c9d5983e9933414ded4e96",
         "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800709",
         "source_event_sha256": "76eddc33885da495e780c7a751745713c0764b4e1de7db4b9056b32813f146ba",
-        "assessment_sha256": "9b9353fb7db1b7d3ceb3e07bb97d91c906f59f2779cc2f67b1d1348e6f6f54f4",
+        "assessment_sha256": "fbae85b0faa0d850b768299297a42b2aec33e768de6a1f08f56fceceb21bc15f",
         "evidence_fact_ids": [],
         "inquiry_ids": [],
         "judgment": "not_determined",
@@ -92682,7 +92738,7 @@
         "event_id": "e875552ca56499b59398c1d8",
         "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800728",
         "source_event_sha256": "2a9543391e9ab95186987d9fdd683bb103bf4a012d2a0c7fe88ea6cf6aec3d88",
-        "assessment_sha256": "c3c09aa66704ee5688732eb9bda2e86642ca69d050186e8f7498cc71329b1664",
+        "assessment_sha256": "be4ecc282f0555367347f39d07d89cd2218e5d3fcc15b0fa1414c0c53016d9d6",
         "evidence_fact_ids": [],
         "inquiry_ids": [],
         "judgment": "not_determined",
@@ -95403,6 +95459,17 @@
         "relationship": "이전 판단의 유지·강화·약화는 추가 근거 확인 전 보류합니다."
       },
       "9b090bf4a2db837373cb2697": {
+        "version": "research-attention-v1",
+        "code": "baseline",
+        "label": "추적 기준 수립",
+        "reason": "검증된 로컬 정기보고서의 첫 추적 기준입니다.",
+        "previous_run_id": null,
+        "judgment": "not_determined",
+        "condition_fulfilled": false,
+        "change_flags": [],
+        "relationship": "이전 분석은 별도 보관하며, 정기보고서 비교는 여기서 시작합니다."
+      },
+      "843979b3a64dbfef173d16c5": {
         "version": "research-attention-v1",
         "code": "baseline",
         "label": "추적 기준 수립",
@@ -98945,7 +99012,7 @@
       "original_content_sha256": "0aefb0cec0b6e8451269e438b2fe1e11c85dc4a569e4ff07897b700e3ab732db"
     },
     "archive.html": {
-      "sha256": "01f7b9e6fcc44ff6cae11ed8c430af992f7f4a37011de4abe35a23086daed1f5",
+      "sha256": "8a86755c0b9462259b7bf88c4bdca18520495c16f6cf80b7b5412c79e18c743e",
       "original_content_sha256": "1641da94f552f4f45a5c5b730fc9a5427d16e228422b2b8bb49de0675cf767cc"
     },
     "daily/2026-05-12.html": {
@@ -99381,7 +99448,7 @@
       "original_content_sha256": "00e69b7ea44d53ed5d9914601587ce74038afc4c939384f179d1d86c71e813d1"
     },
     "browse/companies.html": {
-      "sha256": "0083ea5e214eb3f6553adf1d0b46090880d523bc0057d5becb62e22484220e85",
+      "sha256": "46d103e74a683b9c002cc9c5bf1325ce0fd4501b79a3cca61c62ddcbff8b39fc",
       "kind": "current_scope"
     },
     "browse/events.html": {
@@ -99389,7 +99456,7 @@
       "kind": "current_scope"
     },
     "browse/operation.html": {
-      "sha256": "87408f15d8a55769c45c6f88d498ecc28814bf44a0fd0527a615e53ab9e595e4",
+      "sha256": "7683d55153e39459d312605616c194ec9e92f6672cd93a5d4490224f20d6acbc",
       "kind": "current_scope"
     },
     "browse/event-archive.html": {
@@ -99891,7 +99958,7 @@
     ]
   },
   "automatic_depth": {
-    "checked_at": "2026-12-01T22:03:37.145700+00:00",
+    "checked_at": "2026-12-02T22:03:15.226151+00:00",
     "jobs": [
       {
         "ticker": "005930",
@@ -99930,7 +99997,7 @@
         "base_run_id": "c5c62211cae563ad018b1079",
         "status": "ready",
         "label": "심층 보고서 준비",
-        "next_attempt": "2026-12-01T22:13:26.063855+00:00",
+        "next_attempt": "2026-12-09T22:04:13.078244+00:00",
         "reason": null
       },
       {
@@ -100080,7 +100147,7 @@
         "base_run_id": "217184b3c98fc72e4a3a2d76",
         "status": "ready",
         "label": "심층 보고서 준비",
-        "next_attempt": "2026-12-01T22:12:46.213703+00:00",
+        "next_attempt": "2026-12-09T22:03:57.338363+00:00",
         "reason": null
       },
       {
@@ -100100,7 +100167,7 @@
         "base_run_id": "ac1fecff7588fe67cb4ba8e9",
         "status": "ready",
         "label": "심층 보고서 준비",
-        "next_attempt": "2026-12-01T22:13:03.161370+00:00",
+        "next_attempt": "2026-12-09T22:04:04.343027+00:00",
         "reason": null
       },
       {
@@ -100140,7 +100207,7 @@
         "base_run_id": "411ca5f814e55101fea51585",
         "status": "ready",
         "label": "심층 보고서 준비",
-        "next_attempt": "2026-12-01T22:11:50.973916+00:00",
+        "next_attempt": "2026-12-09T22:03:38.766884+00:00",
         "reason": null
       },
       {
@@ -100160,7 +100227,7 @@
         "base_run_id": "a969d5f906a7e3e2c1af2fa2",
         "status": "ready",
         "label": "심층 보고서 준비",
-        "next_attempt": "2026-12-01T22:12:16.917989+00:00",
+        "next_attempt": "2026-12-09T22:03:47.452408+00:00",
         "reason": null
       },
       {
@@ -101147,11 +101214,11 @@
     {
       "ticker": "010130",
       "company": "고려아연",
-      "status": "awaiting_report",
-      "run_id": null,
-      "period": null,
+      "status": "awaiting_depth",
+      "run_id": "843979b3a64dbfef173d16c5",
+      "period": "2026-q3",
       "quality": null
     }
   ],
-  "homepage_sha256": "8725c575521f1e4ca63cf36f843d4d15f1576d525d7a10ffdc26f4fa89195d41"
+  "homepage_sha256": "eb7b8c5cb5ed6a61070e027acb5c53e32531906abf10d99f1df02651d6e18ac1"
 }
