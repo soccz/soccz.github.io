@@ -10752,6 +10752,62 @@
       }
     },
     {
+      "run_id": "ce77790403df40721428c2eb",
+      "ticker": "010130",
+      "period": "2026-h1",
+      "inquiry": null,
+      "summary_basis": "consolidated",
+      "receipt": "1c4c7006db04b0c0972985c616b5835900466a02a43f741b092897e830d1cf9d",
+      "origin": {
+        "kind": "current_engine",
+        "engine_hash": "84f21460235f471c9cbb9bb840d8812e2d602c6a07905d3119f4ab8fce234680"
+      },
+      "criteria": {
+        "schema_version": 1,
+        "revision": "c40bcb0b035f",
+        "selection_mode": "structured_priority",
+        "selection_label": "지원하는 구조화 우선순위 안에서 조사 선택을 적용합니다.",
+        "scope": "periodic_report",
+        "scope_label": "정기 보고서의 조사 순서와 확인 조건",
+        "principles": [
+          "자료 부족을 사업 악화로 바꾸지 않습니다.",
+          "외국인 매도만으로 검토에서 제외하지 않습니다.",
+          "사용자 기준과 사실 검증을 구분합니다.",
+          "업종과 자료의 범위에 맞는 지표를 사용합니다.",
+          "보고서는 자동 작성하며 사용자는 기준과 프롬프트를 조정합니다.",
+          "이전 판단에는 당시 기준을 보존합니다."
+        ],
+        "semantic_compliance_proven": false,
+        "limitation": "기준 버전과 선택 기록은 임의의 프롬프트 준수나 기업 판단의 정확성을 입증하지 않습니다."
+      },
+      "base_criteria_revision": "c40bcb0b035f",
+      "original_pdf_scope": "frozen_history",
+      "followup_sha256": "2c722b4a181e3c221008bd3b6dce539f536ef690bba7d19857d81e3f87771b56",
+      "body_followup_sha256": "7ba5c52c249dc28c4917d6cb8c68f4298b621f3458fdd2aed92f217677e3c385",
+      "research_review_sha256": "339752b339dc80fe28c53a50ed786e3cd828a909f5f70b48e6d8c3c2b52f1d36",
+      "periodic_review_sha256": "60473085d6eb47c7283a3715f7066d51f9db56b14d20d48561bd39d86f10d6f9",
+      "question_update_sha256": "1afee172ab1b6680db5d03d6a74c962d141d1908e510431ea7394448c7fdda7e",
+      "business_visual_sha256": "a43102ba559d082329a73949fe465e72054d885e8cb1f31936074428735494b1",
+      "business_visual_status": "unavailable",
+      "research_review_scope": {
+        "sector": "nonfinancial",
+        "profit_decomposition": "reconciled",
+        "forward_observations": 0,
+        "valuation": "inputs_incomplete"
+      },
+      "previous_run_id": null,
+      "files": {
+        "index.html": "f1ba9622414aecfe6e4f61c18ee28f7f2628f8a20f7fdccfd288903fc5477f93",
+        "summary.pdf": "c2f0891f85e3c59171059648d227017d2cba28894ac3444b2bf4e46aa64db0d9",
+        "detail.html": "b2b71a49dbcd96f4035ce3df44a12d8ddcc31b0e24ffd8e6c231c86c8d50ea96",
+        "evidence.html": "cd51ba97173a8e976f300f37886bb77f86d00bc1eedf403e9aa57e286489c91f",
+        "detail.pdf": "62daeb17613952d4236c9228a553876ccb4ec3053ceec6b1bdb6e14131bdb09a",
+        "reader.pdf": "a9b3a3dd21fcce341c1019a36134dc95d451f79b6aacdaf654672823c5d0b00a",
+        "followup.html": "91e258fd05ed6bbdcf4c0cf1bb4477e48136268a8a468d40ba0030fb909b430b",
+        "followup.pdf": "e24b6b7565c28d6a70ffd161e19a0ed2f5f6c4c8e566bc67dc12da7c6af1ea63"
+      }
+    },
+    {
       "run_id": "d099f0210ff7052e892fbd5c",
       "ticker": "002760",
       "period": "2026-h1",
@@ -69366,10 +69422,10 @@
   ],
   "deferred_reports": [],
   "delivery": {
-    "generated_at": "2026-12-04T19:00:44.295372+09:00",
+    "generated_at": "2026-12-05T08:26:14.893843+09:00",
     "observed_at": "2026-12-04T18:30:12+09:00",
-    "accepted_reports": 220,
-    "prepared_reports": 220,
+    "accepted_reports": 221,
+    "prepared_reports": 221,
     "deferred_reports": 0
   },
   "criteria": {
@@ -69391,7 +69447,7 @@
     "limitation": "기준 버전과 선택 기록은 임의의 프롬프트 준수나 기업 판단의 정확성을 입증하지 않습니다."
   },
   "followup_coverage": {
-    "reports": 220,
+    "reports": 221,
     "companies": 177,
     "events": 1768,
     "condition_fulfillments": 0,
@@ -97757,6 +97813,17 @@
         "condition_fulfilled": false,
         "change_flags": [],
         "relationship": "이전 분석은 별도 보관하며, 정기보고서 비교는 여기서 시작합니다."
+      },
+      "ce77790403df40721428c2eb": {
+        "version": "research-attention-v1",
+        "code": "baseline",
+        "label": "추적 기준 수립",
+        "reason": "검증된 로컬 정기보고서의 첫 추적 기준입니다.",
+        "previous_run_id": null,
+        "judgment": "not_determined",
+        "condition_fulfilled": false,
+        "change_flags": [],
+        "relationship": "이전 분석은 별도 보관하며, 정기보고서 비교는 여기서 시작합니다."
       }
     },
     "market_caps": {
@@ -101290,7 +101357,7 @@
       "original_content_sha256": "0aefb0cec0b6e8451269e438b2fe1e11c85dc4a569e4ff07897b700e3ab732db"
     },
     "archive.html": {
-      "sha256": "8a86755c0b9462259b7bf88c4bdca18520495c16f6cf80b7b5412c79e18c743e",
+      "sha256": "222fbd8f6cc58c7cac35467ebde101fa147c72cdcabbf5ef1a85b11d3f1c470c",
       "original_content_sha256": "1641da94f552f4f45a5c5b730fc9a5427d16e228422b2b8bb49de0675cf767cc"
     },
     "daily/2026-05-12.html": {
@@ -101726,7 +101793,7 @@
       "original_content_sha256": "00e69b7ea44d53ed5d9914601587ce74038afc4c939384f179d1d86c71e813d1"
     },
     "browse/companies.html": {
-      "sha256": "4da6f998636c1bab6ae00fde329370d2330d938edd3aa064ce7de78ad2c0f483",
+      "sha256": "da993997b908e12570656259ba1c4267860784841a54df5e1e649dcd7a7a60b6",
       "kind": "current_scope"
     },
     "browse/events.html": {
@@ -101734,7 +101801,7 @@
       "kind": "current_scope"
     },
     "browse/operation.html": {
-      "sha256": "4baa49cbae8519343c047f55c8c97bcd80ed4daef2687e72a272c639b05bbd7b",
+      "sha256": "51224bea138e445dfd5b45a83f92000b224b1ad098826ec051a617fec4d55d0f",
       "kind": "current_scope"
     },
     "browse/event-archive.html": {
@@ -102236,7 +102303,7 @@
     ]
   },
   "automatic_depth": {
-    "checked_at": "2026-12-03T22:03:30.623591+00:00",
+    "checked_at": "2026-12-04T22:03:29.651821+00:00",
     "jobs": [
       {
         "ticker": "005930",
@@ -102395,7 +102462,7 @@
         "base_run_id": "c1fc6115edd9dd36405fa05c",
         "status": "ready",
         "label": "심층 보고서 준비",
-        "next_attempt": "2026-12-03T22:06:11.647462+00:00",
+        "next_attempt": "2026-12-11T22:03:57.091746+00:00",
         "reason": null
       },
       {
