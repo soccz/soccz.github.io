@@ -1,15 +1,15 @@
 {
-  "asof": "2026-12-12T10:54:25+00:00",
+  "asof": "2026-12-12T11:04:58+00:00",
   "ic": {
     "short_6h": {
-      "live_30d_mean": 0.031556,
+      "live_30d_mean": 0.03174,
       "holdout": 0.0907,
       "holdout_tstat": 5.95,
       "holdout_n": 47,
       "gate": "OK"
     },
     "long_12h": {
-      "live_30d_mean": 0.061729,
+      "live_30d_mean": 0.060577,
       "holdout": 0.1312,
       "holdout_tstat": 4.57,
       "holdout_n": 23,
@@ -18,18 +18,18 @@
   },
   "realized_30d": {
     "SHORT": {
-      "n": 383,
-      "win_pct": 57.4,
-      "gross_win_pct": 58.0,
-      "net_win_pct": 57.4,
+      "n": 385,
+      "win_pct": 57.1,
+      "gross_win_pct": 57.7,
+      "net_win_pct": 57.1,
       "win_pct_basis": "net_return",
-      "gross_pct": 0.4731,
-      "net_pct": 0.1731,
-      "net_per_basket_pct": 0.4697,
+      "gross_pct": 0.3878,
+      "net_pct": 0.0878,
+      "net_per_basket_pct": 0.3508,
       "n_baskets": 92,
       "cost_pct": 0.3,
-      "tstat_clustered": 0.872,
-      "sharpe": 0.018
+      "tstat_clustered": 0.651,
+      "sharpe": 0.009
     },
     "WATCH_LONG": {
       "n": 0,
@@ -48,8 +48,8 @@
   },
   "realized_basis": "SHORT actionable only; WATCH_LONG observation only; paper/proxy returns",
   "model_age_days": {
-    "xsec_6h.pkl": 75.62,
-    "xsec_12h.pkl": 75.62
+    "xsec_6h.pkl": 75.63,
+    "xsec_12h.pkl": 75.63
   },
   "cost_assumptions": {
     "SHORT": 0.3,
@@ -97,6 +97,6 @@
   "_note": "public sibling of encrypted dashboard data. Aggregates only — no individual picks.",
   "operating_receipt": {
     "closed_sha256": "9d9c8453e0ba9263dafe3de459ab75fe2db638db5c615f13bb7a266f0f194338",
-    "summary_sha256": "c382ed8d70d780c1756335556760e9f5e07306cdad03675adba65a6815c0a077"
+    "summary_sha256": "e83f8544f6275d1e3c01c38bc566d5a1d4cb1fa12ce2c51c02c79ecb7003f38c"
   }
 }
