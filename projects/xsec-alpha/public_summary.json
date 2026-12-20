@@ -1,17 +1,17 @@
 {
-  "asof": "2026-12-20T00:23:38+00:00",
+  "asof": "2026-12-20T00:41:27+00:00",
   "ic": {
     "short_6h": {
       "live_30d_mean": 0.043232,
-      "holdout": 0.0907,
-      "holdout_tstat": 5.95,
-      "holdout_n": 47,
+      "holdout": 0.1144,
+      "holdout_tstat": 5.04,
+      "holdout_n": 46,
       "gate": "FREEZE"
     },
     "long_12h": {
       "live_30d_mean": 0.070685,
-      "holdout": 0.1312,
-      "holdout_tstat": 4.57,
+      "holdout": 0.1348,
+      "holdout_tstat": 4.75,
       "holdout_n": 23,
       "gate": "WARN"
     }
@@ -48,8 +48,8 @@
   },
   "realized_basis": "SHORT actionable only; WATCH_LONG observation only; paper/proxy returns",
   "model_age_days": {
-    "xsec_6h.pkl": 83.18,
-    "xsec_12h.pkl": 83.18
+    "xsec_6h.pkl": 0.0,
+    "xsec_12h.pkl": 83.19
   },
   "cost_assumptions": {
     "SHORT": 0.3,
@@ -97,6 +97,6 @@
   "_note": "public sibling of encrypted dashboard data. Aggregates only — no individual picks.",
   "operating_receipt": {
     "closed_sha256": "9d9c8453e0ba9263dafe3de459ab75fe2db638db5c615f13bb7a266f0f194338",
-    "summary_sha256": "f69e86ba7abb35cd44d117b92e0b718304c5c1d8acfad7b6fd86af3b827f2a64"
+    "summary_sha256": "aeb69db0a886c80bfad993382a3567440985f1dc9d2fe29988495e63a6e96999"
   }
 }
