@@ -807,7 +807,7 @@
     <h2 class="section-title">실현 손익이 0과 구분되는가</h2>
     <p class="story-ref"><a href="/projects/xsec-alpha/#cost-reality">개발일지: gross 양수가 비용 후 손실로 바뀐 이유</a></p>
     <p class="section-desc">
-      SHORT 주 성과는 추천 당시 actionable=true인 기록만 집계한다. 관찰·판정 불명 기록은 아래에서 분리한다. <strong>가정 비용을 차감한 paper/proxy</strong>이며 실제 거래소 fill·펀딩 성과가 아니다.
+      첫 카드는 실제로 거래하는 비트겟 호가로 다시 잰 결과다(펀딩·BTC 헤지 포함). 나머지 카드는 업비트 원화 가격 장부다. SHORT 주 성과는 추천 당시 actionable=true인 기록만 집계한다. 관찰·판정 불명 기록은 아래에서 분리한다. <strong>가정 비용을 차감한 paper/proxy</strong>이며 실제 거래소 fill·펀딩 성과가 아니다.
     </p>
     <div class="two-col" id="realizedHeroGrid"></div>
     <div class="scroll-x" style="margin-top:1.2rem"><table class="data" id="decisionCohortTable"></table></div>
@@ -2156,7 +2156,25 @@ function renderRealizedHero(summary) {
       </div>`;
   }).join('');
 
-  document.getElementById('realizedHeroGrid').innerHTML = cards;
+  // 2026-12-20: the ledger cards below are priced on Upbit KRW; the user trades on Bitget.
+  const v = summary.venue_performance;
+  const vb = (v && v.last_30d) || {};
+  const va = (v && v.all) || {};
+  const vcell = (label, block) => `<div class="rg-cell"><div class="rg-label">${label}</div><div class="rg-val ${sgnClass(block && block.mean_pct)}">${fmtPct(block && block.mean_pct)}</div><div class="muted" style="font-size:0.78em">t ${block && block.nw_t != null ? block.nw_t.toFixed(2) : '—'} · n ${block && block.n != null ? block.n : '—'}</div></div>`;
+  const venueCard = (v && vb.short_net && vb.short_net.n) ? `
+      <div class="card realized-card">
+        <h3>SHORT — 30d at Bitget quotes (실제 거래소)</h3>
+        <div class="realized-grid">
+          ${vcell('비용 후 / 회차', vb.short_net)}
+          ${vcell('펀딩 포함 / 회차', vb.short_funded)}
+          ${vcell('BTC 헤지 / 회차', vb.hedged)}
+          ${vcell('실행 가능만 · 펀딩 포함', vb.actionable_short_funded)}
+          ${vcell('전체 기간 · 비용 후', va.short_net)}
+          ${vcell('전체 기간 · 펀딩 포함', va.short_funded)}
+        </div>
+        <div class="rg-verdict ${sigClass(vb.short_funded && vb.short_funded.nw_t)}">${escapeHtml(sigLabel(vb.short_funded && vb.short_funded.nw_t))} · 진입 T+1h·청산 T+7h 호가, 비용 ${v.venue_cost_bps ?? 22}bp</div>
+      </div>` : '';
+  document.getElementById('realizedHeroGrid').innerHTML = venueCard + cards;
   const cohorts = summary.realized_cohorts || {};
   document.getElementById('decisionCohortTable').innerHTML =
     '<thead><tr><th>30d SHORT 집계</th><th>기록 수</th><th>묶음 수</th><th>평균 net / 묶음</th><th>t (묶음)</th></tr></thead><tbody>' +
